@@ -1,0 +1,451 @@
+@import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Bai Jamjuree", sans-serif;
+}
+
+.hero-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  min-height: 100vh;
+  background: url(./images/bg-header-desktop.png) no-repeat;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 600;
+  color: hsl(210, 10%, 33%);
+}
+
+p {
+  font-weight: 400;
+  color: hsl(201, 11%, 66%);
+}
+
+.hero-section .logo {
+  width: 100px;
+  height: auto;
+  padding: 0 0 30px 0;
+}
+
+.hero-section h1 {
+  padding: 15px 0;
+  font-size: 2.45rem;
+  text-align: center;
+}
+
+.hero-section p {
+  padding: 0 0 20px 0;
+  text-align: center;
+  width: 42%;
+}
+
+.hero-section .buttons {
+  padding: 20px 0 0 0;
+}
+
+.buttons a {
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  margin: 0 5px;
+  transition: all 0.3s ease;
+}
+
+.buttons .btn-1 {
+  background: hsl(171, 66%, 44%);
+  box-shadow: 0 4px hsl(171, 66%, 44%), 0 8px 10px hsl(171, 66%, 44%);
+  border-radius: 50px;
+  padding: 10px 25px;
+}
+
+.buttons .btn-1:hover {
+  background: hsl(171, 66%, 54%);
+  box-shadow: 0 4px hsl(171, 66%, 54%), 0 8px 10px hsl(171, 66%, 54%);
+}
+
+.buttons .btn-2 {
+  background: hsl(233, 100%, 69%);
+  box-shadow: 0 4px hsl(233, 100%, 69%), 0 8px 10px hsl(233, 100%, 69%);
+  border-radius: 50px;
+  padding: 10px 25px;
+}
+
+.buttons .btn-2:hover {
+  background: hsl(233, 100%, 79%);
+  box-shadow: 0 4px hsl(233, 100%, 79%), 0 8px 10px hsl(233, 100%, 79%);
+}
+
+.features-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.features-section .feature-image {
+  width: 600px;
+  height: auto;
+  margin-left: -90px;
+  margin-right: 50px;
+}
+
+.features-section .features-intro {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  margin: 100px 0 100px 0;
+}
+
+.features-section .features-intro h2 {
+  font-size: 2.2rem;
+  padding: 0 0 15px 0;
+}
+
+.features-section .features-intro p {
+  width: 50%;
+}
+
+.features-section .feature-info {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-direction: row;
+}
+
+.features-section .feature-info .feature-text h4 {
+  font-size: 1.6rem;
+  padding: 20px 60px 5px 60px;
+}
+
+.features-section .feature-info .feature-text p {
+  padding: 5px 60px 20px 60px;
+  line-height: 1.7rem;
+  width: 62%;
+}
+
+.about-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 80px 0 80px 0;
+}
+
+.about-section h2 {
+  text-align: center;
+  padding: 0 0 15px 0;
+  font-size: 2.1rem;
+}
+
+.about-section p {
+  text-align: center;
+  width: 48%;
+  padding: 0 0 35px 0;
+}
+
+.more-features-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.more-features-section h2 {
+  text-align: center;
+  font-size: 2rem;
+  padding: 0 0 20px 0;
+}
+
+.more-features-section .special-features {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: center;
+  margin: 60px 0 140px 0;
+}
+
+.more-features-section .special-features .icon {
+  width: 40px;
+  height: auto;
+  padding: 30px 0;
+}
+
+.more-features-section .special-features .feature-1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  gap: 20px;
+}
+
+.more-features-section .special-features .feature-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  gap: 20px;
+}
+
+.more-features-section .special-features .feature-3 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  gap: 20px;
+}
+
+.more-features-section .special-features h4 {
+  text-align: center;
+  font-size: 1.6rem;
+}
+
+.more-features-section .special-features .feature-1 p {
+  text-align: center;
+  width: 85%;
+  line-height: 1.7rem;
+}
+
+.more-features-section .special-features .feature-2 p {
+  text-align: center;
+  width: 90%;
+  line-height: 1.7rem;
+}
+
+.more-features-section .special-features .feature-3 p {
+  text-align: center;
+  width: 90%;
+  line-height: 1.7rem;
+}
+
+.more-features-section .supports {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.more-features-section .supports .supports-icon {
+  padding: 50px;
+}
+
+.cta-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 160px 0 200px 0;
+}
+
+.cta-section .cta-text {
+  margin: 50px 0 30px 0;
+}
+
+.cta-section .cta-text h2 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.cta-section .cta-text p {
+  text-align: center;
+  margin: 20px 0;
+  width: 600px;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  background: hsl(0, 0%, 95%);
+  padding: 30px 150px 40px 150px;
+}
+
+footer .footer-logo {
+  width: 40px;
+  height: auto;
+}
+
+footer .footer-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 80px;
+  margin-left: -200px;
+}
+
+footer .footer-text {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  text-align: left;
+}
+
+footer .footer-text a {
+  text-decoration: none;
+  color: hsl(0, 0%, 45%);
+}
+
+footer .footer-text a:hover {
+  color: hsl(171, 66%, 44%);
+}
+
+.footer-buttons .btn {
+  padding: 0 10px;
+}
+
+.footer-buttons .btn img {
+  width: 20px;
+  height: auto;
+}
+
+.footer-buttons .btn img:hover {
+  filter: invert(68%) sepia(46%) saturate(561%) hue-rotate(123deg)
+    brightness(94%) contrast(93%);
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    max-width: 100%;
+  }
+
+  .hero-section .logo {
+    width: 150px;
+    height: auto;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem;
+    width: 80%;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+    width: 78%;
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 80%;
+  }
+
+  .features-section {
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 200px;
+  }
+
+  .features-section .feature-info {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .features-section .features-intro p {
+    width: 80%;
+  }
+
+  .features-section .feature-image {
+    width: 350px;
+    height: auto;
+    margin: 0;
+  }
+
+  .features-section .feature-info {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .features-section .feature-info .feature-text p {
+    text-align: center;
+    width: 76%;
+    padding: 0;
+    margin: 0 auto;
+  }
+
+  .about-section img {
+    width: 350px;
+    height: auto;
+  }
+
+  .about-section p {
+    width: 80%;
+  }
+
+  .more-features-section .special-features {
+    margin-bottom: 80px;
+  }
+
+  .more-features-section p {
+    width: 80%;
+    text-align: center;
+  }
+
+  .more-features-section .special-features .feature-1 p {
+    width: 80%;
+  }
+
+  .more-features-section .special-features .feature-2 p {
+    width: 85%;
+  }
+
+  .more-features-section .special-features .feature-3 p {
+    width: 80%;
+  }
+
+  .more-features-section .special-features {
+    flex-direction: column;
+  }
+
+  .more-features-section .supports {
+    flex-direction: column;
+  }
+
+  .more-features-section .supports .supports-icon {
+    padding: 40px;
+  }
+
+  .cta-section {
+    margin-top: 80px;
+  }
+
+  .cta-section .cta-text p {
+    width: 305px;
+  }
+
+  footer {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px 40px 20px;
+  }
+
+  footer .footer-text {
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: 40px 0;
+  }
+
+  .footer-buttons .btn {
+    padding: 0 15px;
+  }
+
+  .footer-buttons .btn img {
+    width: 25px;
+  }
+}
